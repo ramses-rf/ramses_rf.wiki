@@ -4,15 +4,15 @@ TL;DR: No.
 
 **Answer**: It depends upon how keen you are on the truth.
 
-A zone's heat demand is known only to the controller - it does not announce this (there are good reasons for that), but it does inform the boiler relay the `heat_demand` of the system as a whole (when it calls for heat).
+A zone's heat demand is known only to the controller - it does not reveal this information, although it does inform the boiler relay the `heat_demand` of the system as a whole (when it calls for heat).
 
 The controller 'determines' each zone's `heat_demand` from the devices in that zone; it 'modulates' that figure according to the two levels of optimization (optimal start/stop & the relatively new advanced load scaling feature). Thus, it 'knows' the `heat_demand` for each zone (indeed, a corresponding figure in shown in the Controller UI).
 
 However, the Controller keeps quiet about it:
- - there's nothing to eavesdrop, and 
+ - it doesn't announce this information, so there's nothing to eavesdrop, and 
  - it wont respond to an appropriately-constructed `RQ` packet
 
-**Work Around**: I was thinking about generating a zone's `heat_demand` from the information that _is _available, but - and this is the bit about 'truth' - it would be an educated guess at best.
+I _was _thinking about generating a zone's `heat_demand` from the information that _is_ available (see below), but - and this is the bit about 'truth' - it would be an educated guess at best.
 
-If you're desperate, then you can calculate the zone's `heat_demand` as the highest of all it's actuators.
+**Work Around**: If you're desperate, then you can calculate the zone's `heat_demand` as the highest of all it's actuators - there is some evidence that this a reasonable thing to do.
 
