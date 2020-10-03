@@ -8,7 +8,7 @@ A zone's heat demand is known only to the controller - it does not reveal this i
 
 The controller 'determines' each zone's `heat_demand` from the devices in that zone; it 'modulates' that figure according to the two levels of optimization (optimal start/stop & the relatively new advanced load scaling feature). Thus, it 'knows' the `heat_demand` for each zone (indeed, a corresponding figure in shown in the Controller UI).
 
-However, the Controller keeps quiet about it:
+However, the Controller keeps quiet about it, specifically:
  - it doesn't announce this information, so there's nothing to eavesdrop, and 
  - it wont respond to an appropriately-constructed `RQ` packet
 
