@@ -2,7 +2,7 @@
 
 Another way of asking the same question is: Can you tell when a zone is calling for heat? 
 
-**TL;DR**: They can't.
+**TL;DR**: They can't. You can't.
 
 **Answer**: It depends upon how keen you are on the truth...
 
