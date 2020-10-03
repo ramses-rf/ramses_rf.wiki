@@ -1,8 +1,8 @@
 **Question**, is there a way to have `heat_demand` per zone instead of per device? I see it in the Controller UI, so...
 
-**Answer**: It depends upon how keen you are on the truth.
-
 TL;DR: No.
+
+**Answer**: It depends upon how keen you are on the truth...
 
 A zone's heat demand is known only to the controller - it does not reveal this information, although it does inform the boiler relay of the `heat_demand` of the system as a whole (when it calls for heat).
 
