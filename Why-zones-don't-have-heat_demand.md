@@ -16,5 +16,5 @@ I _was_ thinking about generating a zone's `heat_demand` from the information th
 
 **Work Around**: If you're desperate, then you can calculate the zone's `heat_demand` as the highest of all it's actuators - there is some evidence that this a reasonable thing to do.
 
-Indeed, _if there is only one actuator in a zone_, then that zone's `heat_demand` must the same as that of the actuator (if all optimizations are off).
+Indeed, _if there is only one actuator in a zone_, then that zone's `heat_demand` must the same as that of its actuator (_if_ all optimizations are off).
 
