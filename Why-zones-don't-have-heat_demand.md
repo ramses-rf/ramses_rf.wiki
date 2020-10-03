@@ -16,5 +16,7 @@ I _was_ thinking about extrapolating a zone's `heat_demand` from the information
 
 **Work Around**: If you're desperate, then you can calculate the zone's `heat_demand` as the highest of all it's actuators - there is some evidence that this a reasonable thing to do.
 
-Indeed, _if there is only one actuator in a zone_, then that zone's `heat_demand` must the same as that of its actuator (_if_ all optimizations are off).
+Specifically, _if_ there is only one actuator in a zone _and if_ all optimizations are off, _then_ that zone's `heat_demand` must the same as that of its actuator.
+
+However, do note that the heat demand in the Controller's UI is a non-linear function of this value.
 
