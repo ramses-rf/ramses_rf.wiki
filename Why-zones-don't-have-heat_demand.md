@@ -4,7 +4,7 @@ Another way of asking the same question is: Can you tell when a zone is calling 
 
 **TL;DR**: They can't. You can't. 
 
-You _can_ see the `relay_demand` of the device that received the call for heat from the controller.  This is equivalent to the heat demand for the entire system.
+You _can_ see the `relay_demand` of the device that receives the call for heat from the controller.  This is equivalent to the heat demand for the entire system.
 
 **Long Answer**: It depends upon how keen you are on the truth...
 
