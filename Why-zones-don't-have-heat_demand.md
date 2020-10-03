@@ -1,8 +1,10 @@
-**Question**: Why can't zones have a `head_demand` like the devices have? I see it in the Controller UI (System Summary page), so...
+**Question**: Why can't zones have a `head_demand` like the devices have? I see it in the controller UI (System Summary page), so...
 
 Another way of asking the same question is: Can you tell when a zone is calling for heat? 
 
-**TL;DR**: They can't. You can't.
+**TL;DR**: They can't. You can't. 
+
+You _can_ see the `relay_demand` of the device that received the call for heat from the controller.  This is equivalent to the heat demand for the entire system.
 
 **Answer**: It depends upon how keen you are on the truth...
 
