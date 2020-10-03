@@ -4,7 +4,7 @@ TL;DR: No.
 
 **Answer**: It depends upon how keen you are on the truth.
 
-A zone's heat demand is known only to the controller - it does not reveal this information, although it does inform the boiler relay the `heat_demand` of the system as a whole (when it calls for heat).
+A zone's heat demand is known only to the controller - it does not reveal this information, although it does inform the boiler relay of the `heat_demand` of the system as a whole (when it calls for heat).
 
 The controller 'determines' each zone's `heat_demand` from the devices in that zone; it 'modulates' that figure according to the two levels of optimization (optimal start/stop & the relatively new advanced load scaling feature). Thus, it 'knows' the `heat_demand` for each zone (indeed, a corresponding figure in shown in the Controller UI).
 
