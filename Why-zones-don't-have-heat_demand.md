@@ -10,7 +10,7 @@ The controller 'determines' each zone's `heat_demand` from the devices in that z
 
 However, the Controller keeps quiet about it, specifically:
  - it doesn't announce this information, so there's nothing to eavesdrop, and 
- - it wont respond to an appropriately-constructed `RQ` packet
+ - it wont respond to an appropriately-constructed `RQ` for this information
 
 I _was_ thinking about generating a zone's `heat_demand` from the information that _is_ available (see below), but - and this is the bit about 'truth' - it would be an educated guess at best; previous experience tells me that this is not the way forward.
 
