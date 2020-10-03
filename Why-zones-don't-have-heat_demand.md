@@ -4,9 +4,9 @@ Another way of asking the same question is: Can you tell when a zone is calling 
 
 **TL;DR**: They can't. You can't. 
 
-**Long Answer**: It depends upon how keen you are on the truth...
-
 You _can_ see the `relay_demand` of the device that received the call for heat from the controller.  This is equivalent to the heat demand for the entire system.
+
+**Long Answer**: It depends upon how keen you are on the truth...
 
 A zone's heat demand is known only to the controller - it does not reveal this information, although it does inform the boiler relay of the `heat_demand` of the system as a whole (when it calls for heat).
 
