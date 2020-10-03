@@ -12,7 +12,7 @@ However, the Controller keeps quiet about it:
  - it doesn't announce this information, so there's nothing to eavesdrop, and 
  - it wont respond to an appropriately-constructed `RQ` packet
 
-I _was _thinking about generating a zone's `heat_demand` from the information that _is_ available (see below), but - and this is the bit about 'truth' - it would be an educated guess at best.
+I _was_ thinking about generating a zone's `heat_demand` from the information that _is_ available (see below), but - and this is the bit about 'truth' - it would be an educated guess at best.
 
 **Work Around**: If you're desperate, then you can calculate the zone's `heat_demand` as the highest of all it's actuators - there is some evidence that this a reasonable thing to do.
 
