@@ -1,4 +1,4 @@
-**Question**, is there a way to have `heat_demand` per zone instead of per device? I see it in the Controller UI, so...
+**Question**, is there a way to have `heat_demand` per zone instead of per device? I see it in the Controller UI (System Summary page), so...
 
 TL;DR: No.
 
@@ -18,5 +18,5 @@ I _was_ thinking about extrapolating a zone's `heat_demand` from the information
 
 Specifically, _if_ there is only one actuator in a zone _and if_ all optimizations are off, _then_ that zone's `heat_demand` must the same as that of its actuator.
 
-However, do note that the demand shown in the Controller's UI is a non-linear function of this value.
+However, do note that the demand shown in the Controller's System Summary page is a non-linear function of this value.
 
