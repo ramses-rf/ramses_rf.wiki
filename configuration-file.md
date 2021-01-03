@@ -9,7 +9,11 @@ The configuration file should be JSON-formatted & can have:
  - an allowlist and/or a blocklist (you can use either, not both)
  - friendly names for devices (to use instead of device_id in messages)
 
-Note that config options given give the CLI will take precedence over those from the config file.
+Note that most config options can be given via the CLI, and they will take precedence. For example:
+```bash
+python client.py -c config.json monitor /dev/ttyUSB1 -o packet.log
+```
+
 
 ### Configuration options
 These are all the available options, with their default values. Generally, `null` is the same as `false`:
