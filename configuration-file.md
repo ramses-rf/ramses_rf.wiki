@@ -35,6 +35,7 @@ These are all the available options, with their default values. Generally, `null
     "config": {
         "use_schema": true
     },
+
     "schema": {
         "controller": "01:145038",
         "system": {
