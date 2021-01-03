@@ -14,17 +14,17 @@ These are all the available options, with their default values. Generally, null 
 ```json
 {
     "config": {
-        "serial_port": null,
         "disable_sending": null,
-        DISABLE_DISCOVERY: false,
-        ENFORCE_ALLOWLIST: null,
-        ENFORCE_BLOCKLIST: null,
-        EVOFW_FLAG: null,
-        MAX_ZONES: 12,
-        PACKET_LOG: null,
-        REDUCE_PROCESSING: 0,
-        USE_NAMES: true,
-        USE_SCHEMA: null
+        "disable_discovery": false,
+        "enforce_allowlist": null,
+        "enforce_blocklist": null,
+        "evofw_flag": null,
+        "max_zones": 12,
+        "packet_log": null,
+        "reduce_processing": 0,
+        "serial_port": null,
+        "use_names": true,
+        "use_schema": null
     }
 }
 ```
