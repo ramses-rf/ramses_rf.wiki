@@ -9,11 +9,6 @@ The configuration file should be JSON-formatted & can have:
  - an allowlist and/or a blocklist (you can use either, not both)
  - friendly names for devices (to use instead of device_id in messages)
 
-Note that most config options can be given via the CLI, and they will take precedence. For example:
-```bash
-python client.py -c config.json monitor /dev/ttyUSB1 -o packet.log
-```
-
 
 ### Configuration options
 These are all the available options, with their default values. Generally, `null` is the same as `false`:
@@ -33,6 +28,11 @@ These are all the available options, with their default values. Generally, `null
         "use_schema": null
     }
 }
+```
+
+Note that most config options can be given via the CLI, and they will take precedence. For example:
+```bash
+python client.py -rr -c config.json listen /dev/ttyUSB1 -o packet.log
 ```
 
 ### Schema options
