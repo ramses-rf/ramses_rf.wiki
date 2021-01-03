@@ -10,7 +10,7 @@ The configuration file shoudl be JSON-formatted & can have:
  - friendly names for devices (to use instead of device_id in messages)
 
 ### Configuration options
-These are all the available options, with their default values. Generally, null is the same as false.
+These are all the available options, with their default values. Generally, `null` is the same as `false`:
 ```json
 {
     "config": {
