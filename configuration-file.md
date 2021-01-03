@@ -52,8 +52,29 @@ python client.py -rr -c config.json listen /dev/ttyUSB1 -o packet.log
 ```
 
 
-### Friendly names
-ccc
-
 ### Allow / Block lists
-ccc
+
+An example config file would be as follows:
+{
+    "config": {
+        "enforce_allowlist": false,
+        "enforce_blocklist": true,
+        "use_names": true
+        },
+
+    "allowlist": {
+        "01:145038": {"name": "Controller"},
+        "13:999997": {"name": "Boiler relay"},
+        "13:999998": {"name": null},
+        "13:999999": {},
+    },
+
+    "blocklist": {
+        "12:999999": {}
+    }
+}
+The allow list will take precedence of the block list. 
+
+### Friendly names
+Friendly names are used in preference to device IDs, and are truncated at 18 characters.
+
