@@ -28,3 +28,25 @@ These are all the available options, with their default values. Generally, `null
     }
 }
 ```
+
+### Schema options
+```json
+{
+    "config": {
+        "use_schema": true
+    },
+    "schema": {
+        "controller": "01:145038",
+        "system": {
+            "heating_control": "13:237335"
+        }
+    }
+}
+```
+
+
+### Friendly names
+ccc
+
+### Allow / Block lists
+ccc
