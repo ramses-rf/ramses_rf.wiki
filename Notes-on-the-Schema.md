@@ -7,7 +7,7 @@ python client.py monitor /dev/ttyUSBx -x "RQ 01:xxxxxx 1F09 00"
 ```
 and hit **Ctrl-C** after the last `RP/01:xxxxxx/0418/xx` - the schema should be there for you. Have you run the CLI yet - to do so is very useful, so get involved in that.
 
-2nd: I have not had a UFH system to test against, so expect some issues. To answer this question:
+2nd: I have not had a UFH system to test against, so expect some issues. 
 
 3rd (the biggie): There are three means used by **evohome_rf** to construct the schema (in order of development):
 
