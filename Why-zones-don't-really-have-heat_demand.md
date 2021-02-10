@@ -1,3 +1,5 @@
+> **NOTE**: Upon reflection, I have implemented the workaround mentioned below.  
+
 **Question**: Why can't zones have a `head_demand` like the devices have? I see it in the controller UI (System Summary page), so...
 
 Another way of asking the same question is: Can you tell when a zone is calling for heat? 
