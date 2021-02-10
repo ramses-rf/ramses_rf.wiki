@@ -27,11 +27,11 @@ I just want to say, just want to avoid confusion: the schema should reflect real
 
 There is no simple means to learn the sensor for a zone, when that sensor is the controller - I do have some code for this, but it is only 'nearly-deterministic' and is currently disabled. That is, the only 'hard/fast' way to know which zone the controller is a sensor for (if any) is via an input schema (which we hope is 'true' to reality for the above reasons).
 
+Note: **evohome_rf** track all controllers (i.e. systems) it sees, but by default the first controller seen is _the_ controller, (unless the allow/block lists come into play) - The schema allows you to ensure that this is your controller.
+
 You don't really need a schema, except for:
- - to ID your controller (vs that of your neighbours) - by default the first controller see is teh default controller (**evohome_rf** will track all controllers is sees, unless the block list comes into play).
- - to ID the zone that the controller is a sensor for
-  
-Everything else can be discovered for evohome (that doesn't apply for other RAMSES-based systems, like Sundial, etc.).
+ - to ID your controller (vs that of your neighbours)
+ - to ID the zone that the controller is a sensor for, everything else can be discovered for evohome (that doesn't apply for other RAMSES-based systems, like Sundial, etc.).
 
 In fact, it is probably better to keep it minimal, rather than risk it being wrong:
 ```
