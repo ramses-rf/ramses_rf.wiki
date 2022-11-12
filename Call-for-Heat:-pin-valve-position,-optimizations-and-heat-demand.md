@@ -1,6 +1,6 @@
 > NOTE: These are collected thought - they will need editing:
 
-### Post 0:
+### Post 0: TRV's heat demand is their pin valve position
 [quote="prescott, post:3098, topic:151584"]
 HR92’s `sensor.04_xxxxxx_heat_demand` is actual valve pin position !
 [/quote]
@@ -43,7 +43,7 @@ However, whether the vale is 'open' or not (i.e. water can flow through it) woul
 **NOTE:** How far a valve is open - or closed - is a separate issue to whether the boiler is heating the CV (the circulating volume of fluid) and/or whether the CV pump is on...
 
 
-Step 2:
+Step 2: Actuator heat demand to Zoen heat Demand
 
 If the transform function (the graph in the link above) creates a heat demand > 0% for a [u]zone[/u] (after considering zone temps, setpoints, system/zone modes, optimalizations, etc.), then the controller will make a 'call for heat' from the boiler (or similar). It is asking fro the CV to be heated & pumped.
 
@@ -72,7 +72,7 @@ In addition
 - the zone heat demand is the transformed value of the highest pin valve position of the TRVs of that zone
 - the boiler (system) heat demand is the highest of all zone's heat demands
 
-### Post 3:
+### Post 3:  Zone heat demands to (optimized) Call for heat
 [quote="zxdavb, post:3111, topic:151584"]
 the boiler (system) heat demand is the highest of all zone’s heat demands
 [/quote]
