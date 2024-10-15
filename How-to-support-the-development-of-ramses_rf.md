@@ -1,4 +1,4 @@
-**ramses_rf** is very unforgiving (the reasons why are explained elsewhere).
+By design, **ramses_rf** is very unforgiving (the reasons why are explained elsewhere).
 
 It is likely that, especially for HVAC systems, the parsers may not support your particular needs, and you want to submit a PR to resolve that.
 
