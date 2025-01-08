@@ -16,7 +16,7 @@ requires-python = ">=3.11"  # use this version of Python, or newer
 Then, install all the dependencies:
 ```bash
 > pip install -r requirements_dev.txt
-...
+Collecting...
 ```
 
 Finally, install the pre-commit hooks, and confirm all tests pass:
