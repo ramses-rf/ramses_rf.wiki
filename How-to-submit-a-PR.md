@@ -13,7 +13,9 @@ requires-python = ">=3.11"  # use this version of Python, or newer
 > source ./venv/bin/activate
 ```
 
-Then, install all the dependencies:
+For `venv` hints, see [Where to put your venvs](https://pybit.es/articles/a-better-place-to-put-your-python-virtual-environments/)
+
+Then, install the additional development dependencies:
 ```bash
 > pip install -r requirements_dev.txt
 Collecting...
