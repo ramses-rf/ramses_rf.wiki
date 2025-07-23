@@ -47,4 +47,10 @@ codespell................................................................Passed
 > pytest tests
 ```
 
+4. 
+To fix import sorts flagged (but not fixed) by `ruff format`, run:
+```bash
+> ruff check --select I --fix
+```
+
 If all the above pass, then you can submit your PR!
