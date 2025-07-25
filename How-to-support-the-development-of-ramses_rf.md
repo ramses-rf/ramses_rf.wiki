@@ -1,3 +1,23 @@
+## Ramses_rf structure
+
+Essentially, there are 4 layers of note:
+
+    ramses_esp -- the dongle operating at the USB/MQTT <--> RF layer
+    ramses_tx -- the 'lower' half of this repo
+    ramses_rf -- the 'upper' half of this repo
+    ramses_cc -- the RAMSES RF custom control for HA
+
+`ramses_tx` converts payloads to JSON and sends them up to `ramses_rf`, which has a concept of things like FANs (ventilation units), REMs (remotes), CO2s (CO2 sensors), etc.
+
+It is up to `ramses_rf` to tell you the (e.g.) current _indoor humidity_ of a FAN. It should do that by using the latest available data, which could be either:
+
+    12A0 packet
+    31DA packet
+
+It should use the most recent packet for this, but may not...
+
+## Fetching packet logs
+
 By design, **ramses_rf** is very unforgiving (the reasons why are explained elsewhere).
 
 It is likely that, especially for HVAC systems, the parsers may not support your particular needs, and you may want to submit a PR to resolve that.
