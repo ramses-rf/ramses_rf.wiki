@@ -1,12 +1,37 @@
-## Configuration file
+## client.py Examples
+
+To monitor ramses_rf messages picked up by a dongle connected to port USB0, and log them in `packet.log`:
+```
+python client.py monitor /dev/ttyUSB0 -o packet.log
+```
+To view the `client.py` help:
+```
+python client.py --help
+```
+
+To send a command to a device, type:
+```
+python client.py execute /dev/ttyUSB0 -x "_verb [seqn] addr0 [addr1 [addr2]] code payload"
+```
+Notes:
+- Before the `I` verb, add a whitespace inside the opening double quote: [RP]|[RQ]|[ I]
+- Skip empty device addresses;
+- Don't enter the packet length.
+
+Send command example:
+```
+python3 client.py execute /dev/cu.usbmodemFD131 -x " I 29:091138 32:022222 22F1 000406"
+```
+
+## client.py Configuration file
 When using **client.py**, you can do this:
 ```bash
 python client.py -c config.json monitor /dev/ttyUSB1
 ```
-The configuration file should be JSON-formatted & can have:
+The configuration file should be JSON-formatted and can contain:
  - configuration options
  - a schema (created a schema before discovery/eavesdropping)
- - an allowlist and/or a blocklist (you can use either, not both)
+ - an allowlist or a blocklist (you can use either, not both)
  - friendly names for devices (to use instead of device_id in messages)
 
 
