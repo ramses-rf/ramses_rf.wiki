@@ -1,15 +1,17 @@
 OMG, the answer to this will be worth making into a wiki entry...
 
-1st (useful to know): the output schema can be used as an input schema, so just use:
+1st: disclaimer for our knowing every available device on the RF network: we do not and we need user feedback (packets, not opinions)
+
+2nd (useful to know): the output schema can be used as an input schema, so just use:
 
 ```python
 python client.py monitor /dev/ttyUSBx -x "RQ 01:xxxxxx 1F09 00"
 ```
-and hit **Ctrl-C** after the last `RP/01:xxxxxx/0418/xx` - the schema should be there for you. Have you run the CLI yet - to do so is very useful, so get involved in that.
+and hit **Ctrl-C** after the last `RP/01:xxxxxx/0418/xx` - the schema should be there for you. Have you run the [CLI](2.-The-client.py-command-line) yet - to do so is very useful, so get involved in that.
 
-2nd: I have not had a UFH system to test against, so expect some issues. 
+3rd (the biggie): How the schema is "created" is currently under development, so expect the following is only correct in part:
 
-3rd (the biggie): There are three means used by **evohome_rf** to construct the schema (in order of development):
+There are three means used by **ramses_rf** to construct the schema (in order of development):
 
 * from eavesdropping (by capturing packets between the controller and other devices)
 * from the input schema provided as a dict
@@ -23,11 +25,11 @@ The schema is important, it is used to construct some meta-data (e.g. zone heat 
 
 >If I use the temperature sensor in the main controller itself for one zone
 
-I just want to say, just want to avoid confusion: the schema should reflect reality: (evohome_rf doesn't change the behaviour of evohome), so 'making' the controller the sensor for a zone is only appropriate if it is the sensor for that zone.
+I just want to say, just want to avoid confusion: the schema should reflect reality: (ramses_rf doesn't change the behaviour of evohome), so 'making' the controller the sensor for a zone is only appropriate if it is the sensor for that zone.
 
 There is no simple means to learn the sensor for a zone, when that sensor is the controller - I do have some code for this, but it is only 'nearly-deterministic' and is currently disabled. That is, the only 'hard/fast' way to know which zone the controller is a sensor for (if any) is via an input schema (which we hope is 'true' to reality for the above reasons).
 
-Note: **evohome_rf** track all controllers (i.e. systems) it sees, but by default the first controller seen is _the_ controller, (unless the allow/block lists come into play) - The schema allows you to ensure that this is your controller.
+Note: **ramses_rf** track all controllers (i.e. systems) it sees, but by default the first controller seen is _the_ controller, (unless the allow/block lists come into play) - The schema allows you to ensure that this is your controller.
 
 You don't really need a schema, except for:
  - to ID your controller (vs that of your neighbours)
