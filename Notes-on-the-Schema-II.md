@@ -2,11 +2,11 @@
 
 TL;DR: The controller uses device data (e.g. sensor temperatures, actuator heat demands), resolved against an internal schema, to determine the system state (e.g. zone temperature).
  
-Some of this data (e.g. the controller's sensor temperature, each zone's heat demand) is not able to be determined by **evohome_rf** without behaving as the controller does, by resolving these packets against the schema.
+Some of this data (e.g. the controller's sensor temperature, each zone's heat demand) is not able to be determined by **ramses_rf** without behaving as the controller does, by resolving these packets against the schema.
 
-A device's location in the schema is tenuous, and the schema is what the controller believes to be true. Of course, your own 'truth' (e.g. a TRV _is_ in a zone) is irrelevant to the controller (as many people see when they first start using **evohome_rf**).  The controller uses the schema to maintain state, and **evohome_rf** hopes to construct the same schema as the controller for reasons that will become obvious soon...
+A device's location in the schema is tenuous, and the schema is what the controller believes to be true. Of course, your own 'truth' (e.g. a TRV _is_ in a zone) is irrelevant to the controller (as many people see when they first start using **ramses_rf**).  The controller uses the schema to maintain state, and **ramses_rf** hopes to construct the same schema as the controller for reasons that will become obvious soon...
 
-Many devices, including the controller have a built-in temperature sensor, and **evohome_rf** **eavesdrops** the reporting of these (which are cast for the controller's benefit), as it maintains the system state in a manner similar to the controller. Note the evohome controller doesn't _have_ to broadcast it's own temperature to itself and, sadly, doesn't do so.
+Many devices, including the controller have a built-in temperature sensor, and **ramses_rf** **eavesdrops** the reporting of these (which are cast for the controller's benefit), as it maintains the system state in a manner similar to the controller. Note the evohome controller doesn't _have_ to broadcast it's own temperature to itself and, sadly, doesn't do so.
 
 Now a zone's temperature (as reported by the controller) is the temperature of the device tagged in the controllers schema as the sensor for that zone. There is no other plan, such as:
  - no alternative sensor device should the first stop reporting temps for whatever reason
@@ -14,7 +14,7 @@ Now a zone's temperature (as reported by the controller) is the temperature of t
  
  **evhome_rf** uses **discovery** (i.e. it simply asks the controller) to get the schema - and thus to get teh device ID of each zone's sensor. Unfortunately, the controller doesn't tell you what zone _it_ is the sensor for - that zone will simply be reported as having no sensor.
  
- There are other issues too, but the main point is this - **evohome_rf** cannot guarantee it knows what zone the controller is a sensor for (from discovery), although it _could_ in many circumstances be very confident of which (from eavesdropping - this feature is not enabled, presently).
+ There are other issues too, but the main point is this - **ramses_rf** cannot guarantee it knows what zone the controller is a sensor for (from discovery), although it _could_ in many circumstances be very confident of which (from eavesdropping - this feature is not enabled, presently).
  
 ### Questions & Answers
 Note: The controller, as a device, has no concept of setpoint, because it is not an actuator (i.e. it is not a TRV, a relay, etc.).
@@ -45,4 +45,4 @@ As I've said - there is little advantage is manually adding the controller (as a
 
 > I initially thought "oh cool, you also get all the device individual data too" but then noticed that some facets were missing for the hall room thermostat device (which is the controller).
 
-This works both ways - there is some missing device data (e.g. the controller's temperature sensor) and some missing zone data (e.g. each zone's individual heat demand- evohome_rf derives this in a similar way to the controller (i.e. using a schema & device data).
+This works both ways - there is some missing device data (e.g. the controller's temperature sensor) and some missing zone data (e.g. each zone's individual heat demand- ramses_rf derives this in a similar way to the controller (i.e. using a schema & device data).
