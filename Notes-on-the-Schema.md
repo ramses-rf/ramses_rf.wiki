@@ -1,15 +1,17 @@
 OMG, the answer to this will be worth making into a wiki entry...
 
-1st: disclaimer for our knowing every available device on the RF network: we do not and we need user feedback (packets, not opinions)
+1. **Disclaimer** for our knowing every available device on the RF network: we do not and we need user feedback (packets, not opinions)
 
-2nd (useful to know): the output schema can be used as an input schema, so just use:
+2. (useful to know): The **output schema can be used as an input schema**, so just use:
 
 ```python
 python client.py monitor /dev/ttyUSBx -x "RQ 01:xxxxxx 1F09 00"
 ```
 and hit **Ctrl-C** after the last `RP/01:xxxxxx/0418/xx` - the schema should be there for you. Have you run the [CLI](2.-The-client.py-command-line) yet - to do so is very useful, so get involved in that.
 
-3rd (the biggie): How the schema is "created" is currently under development, so expect the following is only correct in part:
+3. (the biggie): **How the schema is "created"**
+
+Important: Schema discovery is under development as of 0.57.10, so expect the following to be only correct in part:
 
 There are three means used by **ramses_rf** to construct the schema (in order of development):
 
@@ -21,7 +23,7 @@ There are advantages to all 3 options - and each has issues, too. One is that wh
 
 The schema is important, it is used to construct some meta-data (e.g. zone heat demand from the child devices of that zone), and the objects (so you can, e.g. set the mode of a zones).
 
-4th...
+4. ...
 
 >If I use the temperature sensor in the main controller itself for one zone
 
